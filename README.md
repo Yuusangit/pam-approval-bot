@@ -49,6 +49,17 @@ Google Chat card buttons only support opening a URL. There's no signed "this but
 
 The first version of this put that data directly into query parameters, which turned out to be a mistake: URL encoding isn't encryption, and anything in a URL tends to end up somewhere it shouldn't (request logs, OAuth redirect logs, browser history). The current version encrypts the whole payload with Fernet and puts a single opaque, expiring token in the URL path instead. Full details, including exactly how I found the leak, are in the Medium post.
 
+## What was changed before publishing
+
+This was pulled from a real internal system, so the following was sanitized throughout:
+
+- The real company domain and any `@company.co.id`-style emails were replaced with `@example.com`.
+- Real employee names were replaced with generic labels (`person1`, `person2`, ...).
+- Google Chat user IDs (`users/...`) were replaced with randomized values.
+- The GCP organization ID and Cloud Run project number were replaced with randomized placeholders (`XXXXXXXXXXXX` or random digits).
+- The Google Chat space ID was replaced with a placeholder (`spaces/REPLACE_WITH_YOUR_SPACE_ID`).
+- The company name prefix used in internal project/resource naming was replaced with `acme`.
+
 ## Running this yourself
 
 This isn't a drop-in deployable package. It's the actual internal implementation with company-specific values swapped for placeholders, so you'll need to fill in your own values before any of it runs:
