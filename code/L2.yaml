@@ -1,0 +1,13 @@
+l2_approvers:
+  - id: "users/325288095701543039117"
+    email: "person8@example.com"
+  - id: "users/182278248963834657871"
+    email: "person9@example.com"
+  - id: "users/331509839301031051834"
+    email: "person10@example.com"
+  - id: "users/738299737631165667010"
+    email: "person11@example.com"
+  - id: "users/651333872624731781080"
+    email: "person12@example.com"
+  - id: "users/132677360260647468723"
+    email: "person13@example.com"

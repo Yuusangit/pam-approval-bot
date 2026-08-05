@@ -1,0 +1,37 @@
+# User ID format: users/XXXXXXXXXXXXXXXXX
+# Cara dapat User ID: 
+# 1. Mention user di chat lalu inspect element
+# 2. Atau gunakan Google Admin SDK Directory API
+# 3. Format: users/123456789012345678901
+
+approver_groups:
+  security_team:
+    - id: "users/104332181960013389083"
+      email: "person1@example.com"
+    - id: "users/863794026542351161559"
+      email: "person2@example.com"
+    - id: "users/407816184959310341316"
+      email: "person3@example.com"
+  dba_team:
+    - id: "users/475255341928327648350"
+      email: "person4@example.com"
+    - id: "users/305641395376724238849"
+      email: "person5@example.com"
+  tech_team:
+    - id: "users/696532871012269166978"
+      email: "person6@example.com"
+    - id: "users/480184514627048281489"
+      email: "person7@example.com"
+  sre_team:
+    - id: "users/325288095701543039117"
+      email: "person8@example.com"
+    - id: "users/182278248963834657871"
+      email: "person9@example.com"
+    - id: "users/331509839301031051834"
+      email: "person10@example.com"
+    - id: "users/738299737631165667010"
+      email: "person11@example.com"
+    - id: "users/651333872624731781080"
+      email: "person12@example.com"
+    - id: "users/132677360260647468723"
+      email: "person13@example.com"
